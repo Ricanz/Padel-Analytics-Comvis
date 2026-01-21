@@ -1,0 +1,30 @@
+# kaleav
+# ffmpeg
+# matplotlib
+# opencv-python
+# pims
+# plotly
+# seaborn 
+# supervision
+# ultralytics
+# streamlit
+# parse
+
+# visualization
+matplotlib
+seaborn
+plotly
+kaleido
+
+# computer vision
+opencv-python
+pims
+supervision
+ultralytics
+
+# video
+ffmpeg-python
+
+# app
+streamlit
+parse
